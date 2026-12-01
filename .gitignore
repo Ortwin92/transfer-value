@@ -1,0 +1,14 @@
+# Data: te groot voor GitHub, download via Kaggle (zie README)
+data/
+
+# Virtuele omgeving
+.venv/
+
+# Python- en Jupyter-hulpbestanden
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Editor- en systeembestanden
+.vscode/
+Thumbs.db
