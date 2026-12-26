@@ -4,3 +4,5 @@ notebooks/
 .git/
 __pycache__/
 *.ipynb
+.env
+.pytest_cache/

@@ -4,10 +4,14 @@ data/
 # Virtuele omgeving
 .venv/
 
+# Secrets: sleutels en wachtwoorden horen niet in git
+.env
+
 # Python- en Jupyter-hulpbestanden
 __pycache__/
 *.pyc
 .ipynb_checkpoints/
+.pytest_cache/
 
 # Editor- en systeembestanden
 .vscode/
