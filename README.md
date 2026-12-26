@@ -4,6 +4,8 @@ Project voor het vak Cloud for AI (VIVES, 2026-2027).
 
 Een ML-model dat de marktwaarde van een voetballer voorspelt. Een scout van een Belgische club kan daarmee een vraagprijs objectief beoordelen voor de club een bod uitbrengt.
 
+De API draait online op https://marktwaarde-api.onrender.com/docs (gratis instance in de regio Frankfurt, de eerste vraag na een pauze kan tot een minuut duren).
+
 ## Architectuur
 
 Het project bestaat uit twee delen: de ontwikkeling van het model in notebooks, en de deployment als API in een Docker-container.
@@ -131,6 +133,7 @@ Voer daarna eerst `01_verkenning_marktwaarde.ipynb` uit en dan `02_model.ipynb`.
 - **Grootte modelbestand**: 17,17 MB.
 - **Grootte Docker-image**: 707 MB, of 163 MB gecomprimeerd.
 - **Dagelijkse berekening**: 1,4 seconden voor 19.252 spelers.
+- **Responstijd**: ongeveer 5 ms voor een opzoeking en ongeveer 34 ms voor een nieuwe voorspelling.
 
 ## Waarom deze aanpak?
 
